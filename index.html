@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Connect 2026 | Event</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container">
+            <h1>Urban Connect 2026</h1>
+            <p>The future of digital innovation is here. Join the movement.</p>
+            
+            <div id="countdown">
+                <ul>
+                    <li><span id="days"></span>Days</li>
+                    <li><span id="hours"></span>Hours</li>
+                    <li><span id="minutes"></span>Min</li>
+                    <li><span id="seconds"></span>Sec</li>
+                </ul>
+            </div>
+            <a href="#register" class="btn">Secure Your Spot</a>
+        </div>
+    </section>
+
+    <section class="details container">
+        <h2>Event Info</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Where</h3>
+                <p>Digital Plaza, Downtown<br>Grand Hall, Floor 4</p>
+            </div>
+            <div class="card">
+                <h3>When</h3>
+                <p>March 15, 2026<br>09:00 AM - 05:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="registration">
+        <div class="container">
+            <h2>Register Now</h2>
+            <form id="registrationForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <select required>
+                    <option value="">Select Pass Type</option>
+                    <option value="standard">Standard Pass</option>
+                    <option value="vip">VIP Access</option>
+                </select>
+                <button type="submit" class="btn">Complete Registration</button>
+            </form>
+            <div id="formFeedback" class="hidden">Thank you! Your spot is reserved.</div>
+        </div>
+    </section>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
